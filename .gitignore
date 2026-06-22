@@ -1,0 +1,17 @@
+# Arquivos gerados pelo programa
+log.txt
+
+# Pastas criadas automaticamente
+PDFs/
+Planilhas/
+Imagens/
+ZIP/
+Outros/
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Ambiente virtual
+venv/
+.env
